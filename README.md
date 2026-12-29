@@ -1,4 +1,7 @@
 # 退学后，我遇见了整个青春
+
+**创作入口**　[fangxueyiqizou 最高创作规范](NOVEL-CORE-001.md) · [创作交接](timeline/CONTINUITY.md) · [正式正文](chapters/README.md) · [大事件库](plots/events/README.md)
+
 原工程名：放学一起走（保留仓库地址）。正式书名由作者确认。
 - [番茄发布方案](publishing/FANQIE-001.md)
 原创青春校园长篇小说工程。临江市第三中学高一八班，五位核心主角与完整班级群像。
